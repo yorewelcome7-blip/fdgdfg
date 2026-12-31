@@ -1,0 +1,16 @@
+plugins { id 'net.fabricmc.fabric-loom-remap' version '1.20-SNAPSHOT' }
+version = '1.0.0'
+base { archivesName = "schoolvisuals-${project.minecraft_version}" }
+sourceSets { main { java { srcDir "src/v${project.minecraft_version.replace('.', '_')}/java" } } }
+dependencies {
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    mappings loom.officialMojangMappings()
+    modImplementation "net.fabricmc:fabric-loader:0.20.1"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+}
+processResources {
+    def mc = project.minecraft_version
+    inputs.property 'mc', mc
+    filesMatching('fabric.mod.json') { expand 'mc': mc }
+}
+tasks.withType(JavaCompile).configureEach { options.release = 21; options.encoding = 'UTF-8' }

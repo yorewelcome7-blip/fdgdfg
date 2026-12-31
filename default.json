@@ -1,0 +1,7 @@
+{
+  "providers": [
+    { "type": "bitmap", "file": "schoolvisuals:font/logo.png", "height": 64, "ascent": 7, "chars": ["\\uE000"] },
+    { "type": "bitmap", "file": "schoolvisuals:font/logo.png", "height": 16, "ascent": 7, "chars": ["\\uE001"] },
+    { "type": "ttf", "file": "schoolvisuals:ui.ttf", "size": 11, "oversample": 2, "shift": [0, 0.5] }
+  ]
+}

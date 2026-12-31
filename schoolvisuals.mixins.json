@@ -1,0 +1,2 @@
+{ "required": true, "package": "school.visuals.mixin", "compatibilityLevel": "JAVA_21",
+  "client": ["GuiMixin", "AspectMixin", "HitboxMixin"], "injectors": { "defaultRequire": 1 } }

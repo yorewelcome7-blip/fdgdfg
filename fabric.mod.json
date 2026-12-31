@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "schoolvisuals",
+  "version": "1.0.0",
+  "name": "School Visuals",
+  "environment": "client",
+  "entrypoints": { "client": ["school.visuals.SchoolVisuals"] },
+  "mixins": ["schoolvisuals.mixins.json"],
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "${mc}", "fabric-api": "*", "java": ">=21" }
+}
